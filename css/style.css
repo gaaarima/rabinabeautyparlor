@@ -1,0 +1,422 @@
+/*
+    Name:        Garima Shrestha
+    Course:      CMST 386
+    Description: Shared stylesheet — refined editorial theme
+*/
+
+/* ── Google Fonts ──────────────────────────────────────────────── */
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&display=swap');
+
+/* ── Custom Properties ─────────────────────────────────────────── */
+:root {
+    --primary:        #337ab7;
+    --primary-dark:   #1e5a8e;
+    --primary-light:  #dbeafe;
+    --primary-muted:  #e8f2fc;
+
+    --header-bg:      #111827;
+    --header-border:  #1f2f47;
+    --nav-hover:      rgba(255,255,255,.10);
+
+    --bg:             #f4f7fb;
+    --surface:        #ffffff;
+    --surface-alt:    #f8faff;
+    --border:         #e2e8f0;
+    --border-strong:  #cbd5e1;
+
+    --text:           #1e2939;
+    --text-secondary: #4b5563;
+    --text-muted:     #9ca3af;
+
+    --radius-sm:      4px;
+    --radius:         8px;
+    --radius-lg:      12px;
+
+    --shadow-xs:      0 1px 2px rgba(0,0,0,.06);
+    --shadow-sm:      0 1px 4px rgba(0,0,0,.07), 0 1px 2px rgba(0,0,0,.05);
+    --shadow:         0 4px 14px rgba(0,0,0,.08), 0 2px 6px rgba(0,0,0,.05);
+    --shadow-lg:      0 12px 32px rgba(0,0,0,.10), 0 4px 12px rgba(0,0,0,.06);
+
+    --ease:           cubic-bezier(.4, 0, .2, 1);
+    --duration:       180ms;
+    --duration-slow:  320ms;
+
+    --max-width:      920px;
+    --font-display:   'DM Serif Display', Georgia, 'Times New Roman', serif;
+    --font-body:      'DM Sans', system-ui, -apple-system, sans-serif;
+    --font-mono:      'SFMono-Regular', Consolas, 'Liberation Mono', monospace;
+}
+
+/* ── Reset & Base ──────────────────────────────────────────────── */
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family:      var(--font-body);
+    font-size:        1rem;
+    line-height:      1.7;
+    margin:           0;
+    padding:          0;
+    background:       var(--bg);
+    color:            var(--text);
+    -webkit-font-smoothing: antialiased;
+}
+
+/* ── Header ────────────────────────────────────────────────────── */
+header {
+    background:   var(--header-bg);
+    color:        #fff;
+    padding:      1.25rem 2rem;
+    border-bottom: 3px solid var(--primary);
+    position:     sticky;
+    top:          0;
+    z-index:      100;
+    box-shadow:   0 2px 16px rgba(0,0,0,.25);
+}
+
+header h1 {
+    font-family:  var(--font-display);
+    font-size:    1.55rem;
+    font-style:   italic;
+    margin:       0 0 0.6rem 0;
+    letter-spacing: .01em;
+    color:        #fff;
+}
+
+/* ── Navigation ────────────────────────────────────────────────── */
+nav ul {
+    padding:        0;
+    list-style:     none;
+    margin:         0;
+    display:        flex;
+    flex-wrap:      wrap;
+    gap:            2px;
+}
+
+nav ul li {
+    display:    inline-block;
+    position:   relative;
+}
+
+nav a {
+    color:           rgba(255,255,255,.88);
+    text-decoration: none;
+    font-size:       0.875rem;
+    font-weight:     500;
+    letter-spacing:  .02em;
+    padding:         5px 12px;
+    border-radius:   var(--radius-sm);
+    display:         inline-block;
+    transition:      background var(--duration) var(--ease),
+                     color var(--duration) var(--ease);
+}
+
+nav a:hover {
+    background: var(--nav-hover);
+    color:      #fff;
+}
+
+/* Dropdown */
+nav ul li ul {
+    display:       none;
+    position:      absolute;
+    top:           calc(100% + 4px);
+    left:          0;
+    background:    #1c2b3a;
+    border:        1px solid rgba(255,255,255,.10);
+    border-radius: var(--radius-sm);
+    list-style:    none;
+    padding:       4px;
+    margin:        0;
+    min-width:     150px;
+    z-index:       200;
+    box-shadow:    var(--shadow-lg);
+}
+
+nav ul li:hover ul {
+    display: block;
+}
+
+nav ul li ul li {
+    display: block;
+    margin:  0;
+}
+
+nav ul li ul li a {
+    display:       block;
+    padding:       7px 12px;
+    white-space:   nowrap;
+    border-radius: var(--radius-sm);
+    font-size:     0.82rem;
+}
+
+nav ul li ul li a:hover {
+    background: rgba(255,255,255,.08);
+}
+
+/* ── Layout wrapper ────────────────────────────────────────────── */
+main {
+    max-width: var(--max-width);
+    margin:    2rem auto;
+    padding:   0 1.5rem 3rem;
+}
+
+/* ── Page-level headings ───────────────────────────────────────── */
+main > h2:first-child,
+main > h2:first-of-type {
+    font-family:  var(--font-display);
+    font-size:    1.85rem;
+    font-style:   italic;
+    color:        var(--text);
+    margin-top:   0;
+    margin-bottom: 1.5rem;
+    border-bottom: 2px solid var(--border);
+    padding-bottom: .5rem;
+}
+
+h2 {
+    font-family:   var(--font-display);
+    font-size:     1.35rem;
+    font-style:    italic;
+    color:         var(--text);
+    border-bottom: 1px solid var(--border);
+    padding-bottom: .3rem;
+    margin-top:    0.25rem;
+    margin-bottom: .75rem;
+    letter-spacing: .01em;
+}
+
+h3 {
+    font-family:  var(--font-body);
+    font-size:    1rem;
+    font-weight:  600;
+    color:        var(--primary-dark);
+    margin-top:   1.5rem;
+    margin-bottom: .4rem;
+    letter-spacing: .01em;
+    text-transform: uppercase;
+    font-size:    0.8rem;
+    letter-spacing: .08em;
+}
+
+/* ── Sections ──────────────────────────────────────────────────── */
+section {
+    background:   var(--surface);
+    border-radius: var(--radius);
+    border-left:  4px solid var(--primary);
+    padding:      1.5rem 1.75rem;
+    margin-bottom: 1.5rem;
+    box-shadow:   var(--shadow-sm);
+    transition:   box-shadow var(--duration-slow) var(--ease),
+                  border-color var(--duration-slow) var(--ease);
+}
+
+section:hover {
+    box-shadow:   var(--shadow);
+}
+
+/* ── Paragraphs & Lists ────────────────────────────────────────── */
+p {
+    margin-bottom: 1rem;
+    color:         var(--text-secondary);
+    line-height:   1.75;
+}
+
+p strong {
+    color:      var(--text);
+    font-weight: 600;
+}
+
+main ul,
+main ol {
+    padding-left: 1.5rem;
+    color:        var(--text-secondary);
+}
+
+main ul li,
+main ol li {
+    margin-bottom: .5rem;
+    line-height:   1.7;
+}
+
+/* ── Links (outside nav) ───────────────────────────────────────── */
+a {
+    color:           var(--primary);
+    text-decoration: none;
+    transition:      color var(--duration) var(--ease);
+}
+
+a:hover {
+    color:           var(--primary-dark);
+    text-decoration: underline;
+}
+
+/* ── Code blocks ───────────────────────────────────────────────── */
+pre {
+    background:   var(--surface-alt);
+    border:       1px solid var(--border);
+    border-left:  3px solid var(--primary);
+    border-radius: var(--radius-sm);
+    padding:      1rem 1.25rem;
+    overflow-x:   auto;
+    font-family:  var(--font-mono);
+    font-size:    0.85rem;
+    line-height:  1.6;
+    color:        var(--text);
+}
+
+code {
+    font-family:  var(--font-mono);
+    font-size:    0.88em;
+    background:   var(--primary-muted);
+    color:        var(--primary-dark);
+    padding:      .15em .4em;
+    border-radius: 3px;
+}
+
+pre code {
+    background:   transparent;
+    color:        inherit;
+    padding:      0;
+    font-size:    inherit;
+}
+
+/* ── Gallery grid ──────────────────────────────────────────────── */
+.gallery-grid {
+    display:               grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap:                   20px;
+    max-width:             680px;
+    margin:                1.5rem auto;
+}
+
+figure {
+    margin:          0;
+    padding:         0;
+    display:         flex;
+    flex-direction:  column;
+    align-items:     center;
+    background:      var(--surface);
+    border-radius:   var(--radius);
+    padding:         .75rem;
+    box-shadow:      var(--shadow-xs);
+    border:          1px solid var(--border);
+    transition:      box-shadow var(--duration-slow) var(--ease),
+                     transform   var(--duration-slow) var(--ease);
+}
+
+figure:hover {
+    box-shadow: var(--shadow);
+    transform:  translateY(-2px);
+}
+
+figcaption {
+    text-align:  center;
+    font-style:  italic;
+    margin-top:  .6rem;
+    font-size:   0.82rem;
+    color:       var(--text-muted);
+    max-width:   200px;
+    word-wrap:   break-word;
+    line-height: 1.4;
+}
+
+img {
+    border:        1px solid var(--border);
+    border-radius: var(--radius-sm);
+    width:         200px;
+    height:        150px;
+    object-fit:    cover;
+    display:       block;
+    transition:    border-color var(--duration) var(--ease);
+}
+
+figure:hover img {
+    border-color: var(--primary);
+}
+
+/* ── Home button ───────────────────────────────────────────────── */
+.home-btn {
+    display:         inline-flex;
+    align-items:     center;
+    gap:             6px;
+    background:      var(--primary);
+    color:           #fff;
+    padding:         8px 18px;
+    border-radius:   var(--radius-sm);
+    text-decoration: none;
+    font-size:       0.875rem;
+    font-weight:     500;
+    margin-bottom:   1.25rem;
+    box-shadow:      0 2px 6px rgba(51,122,183,.30);
+    transition:      background var(--duration) var(--ease),
+                     box-shadow  var(--duration) var(--ease),
+                     transform   var(--duration) var(--ease);
+}
+
+.home-btn:hover {
+    background:      var(--primary-dark);
+    color:           #fff;
+    text-decoration: none;
+    box-shadow:      0 4px 12px rgba(51,122,183,.40);
+    transform:       translateY(-1px);
+}
+
+/* ── Footer ────────────────────────────────────────────────────── */
+footer {
+    text-align:   center;
+    padding:      1.5rem 2rem;
+    margin-top:   3rem;
+    background:   var(--header-bg);
+    border-top:   3px solid var(--primary);
+    color:        rgba(255,255,255,.65);
+    font-size:    0.875rem;
+}
+
+footer p {
+    margin:  0;
+    color:   rgba(255,255,255,.6);
+}
+
+footer a.home-btn {
+    margin-bottom: .75rem;
+}
+
+/* ── Responsive ────────────────────────────────────────────────── */
+@media (max-width: 640px) {
+    header {
+        padding: 1rem 1rem .75rem;
+    }
+
+    header h1 {
+        font-size: 1.25rem;
+    }
+
+    main {
+        padding:    0 1rem 2rem;
+        margin-top: 1.25rem;
+    }
+
+    section {
+        padding: 1.1rem 1.1rem;
+    }
+
+    .gallery-grid {
+        grid-template-columns: 1fr;
+        max-width:             260px;
+    }
+
+    nav ul {
+        gap: 0;
+    }
+
+    nav a {
+        font-size: 0.8rem;
+        padding:   4px 8px;
+    }
+}

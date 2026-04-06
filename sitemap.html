@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Site Map</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #fff;
+      padding: 40px 20px;
+    }
+
+    .tree {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    /* ── boxes ── */
+    .node {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 10px 18px;
+      border-radius: 4px;
+      font-weight: bold;
+      font-size: 14px;
+      white-space: nowrap;
+    }
+
+    .node-root   { background: #1a3a5c; color: #fff; min-width: 160px; }
+    .node-level1 { background: #2e5f9e; color: #fff; min-width: 140px; }
+    .node-level2 { background: #a8c4e0; color: #1a3a5c; font-weight: normal; min-width: 130px; }
+
+    /* ── layout ── */
+    .level1-row {
+      display: flex;
+      align-items: flex-start;
+      justify-content: center;
+      gap: 0;
+      position: relative;
+    }
+
+    /* vertical line from root down */
+    .root-connector {
+      width: 2px;
+      height: 40px;
+      background: #555;
+      margin: 0 auto;
+    }
+
+    /* horizontal bar spanning all level-1 nodes */
+    .h-bar-wrap {
+      position: relative;
+      display: flex;
+      justify-content: center;
+    }
+
+    .h-bar {
+      position: absolute;
+      top: 0;
+      height: 2px;
+      background: #555;
+    }
+
+    /* each column in the level-1 row */
+    .col {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 0 20px;
+    }
+
+    /* vertical tick from horizontal bar down to level-1 box */
+    .v-tick {
+      width: 2px;
+      height: 30px;
+      background: #555;
+    }
+
+    /* vertical line from level-1 down to children */
+    .v-line {
+      width: 2px;
+      background: #555;
+    }
+
+    /* children list */
+    .children {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 6px;
+      margin-top: 8px;
+    }
+  </style>
+</head>
+<body>
+
+<div class="tree">
+
+  <!-- ROOT -->
+  <div class="node node-root">HOME</div>
+  <div class="root-connector"></div>
+
+  <!-- horizontal bar + level-1 columns -->
+  <div style="position:relative; width:100%;">
+
+    <!-- the spanning horizontal bar is drawn via JS below; use inline SVG instead -->
+    <svg id="connectors" style="position:absolute;top:0;left:0;width:100%;height:100%;pointer-events:none;overflow:visible;"></svg>
+
+    <div class="level1-row" id="level1Row">
+
+      <!-- Services -->
+      <div class="col" id="col-services">
+        <div class="v-tick"></div>
+        <div class="node node-level1">Services</div>
+        <div class="v-line" style="height:14px;"></div>
+        <div class="children">
+          <div class="node node-level2">Hair</div>
+          <div class="node node-level2">Skin &amp; Face</div>
+          <div class="node node-level2">Bridal</div>
+        </div>
+      </div>
+
+      <!-- Gallery -->
+      <div class="col" id="col-gallery">
+        <div class="v-tick"></div>
+        <div class="node node-level1">Gallery</div>
+      </div>
+
+      <!-- Book Appointment -->
+      <div class="col" id="col-book">
+        <div class="v-tick"></div>
+        <div class="node node-level1">Book Appointment</div>
+      </div>
+
+      <!-- About -->
+      <div class="col" id="col-about">
+        <div class="v-tick"></div>
+        <div class="node node-level1">About</div>
+        <div class="v-line" style="height:14px;"></div>
+        <div class="children">
+          <div class="node node-level2">Our Story</div>
+          <div class="node node-level2">Meet the Team</div>
+        </div>
+      </div>
+
+      <!-- Testimonials -->
+      <div class="col" id="col-testimonials">
+        <div class="v-tick"></div>
+        <div class="node node-level1">Testimonials</div>
+      </div>
+
+      <!-- Contact -->
+      <div class="col" id="col-contact">
+        <div class="v-tick"></div>
+        <div class="node node-level1">Contact</div>
+      </div>
+
+    </div><!-- /level1-row -->
+  </div>
+
+</div>
+
+<script>
+  // Draw a horizontal line connecting all column v-ticks
+  window.addEventListener('load', () => {
+    const svg = document.getElementById('connectors');
+    const row = document.getElementById('level1Row');
+    const cols = row.querySelectorAll('.col');
+    const rowRect = row.getBoundingClientRect();
+    const containerRect = svg.parentElement.getBoundingClientRect();
+
+    const tops = Array.from(cols).map(col => {
+      const tick = col.querySelector('.v-tick');
+      const r = tick.getBoundingClientRect();
+      return {
+        x: r.left + r.width / 2 - containerRect.left,
+        y: r.top - containerRect.top
+      };
+    });
+
+    const minX = tops[0].x;
+    const maxX = tops[tops.length - 1].x;
+    const y = tops[0].y;
+
+    const line = document.createElementNS('http://www.w3.org/2000/svg', 'line');
+    line.setAttribute('x1', minX);
+    line.setAttribute('y1', y);
+    line.setAttribute('x2', maxX);
+    line.setAttribute('y2', y);
+    line.setAttribute('stroke', '#555');
+    line.setAttribute('stroke-width', '2');
+    svg.appendChild(line);
+  });
+</script>
+
+</body>
+</html>
