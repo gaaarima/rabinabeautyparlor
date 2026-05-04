@@ -1,33 +1,247 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Project 4 - CMST 386</title>
-    <link rel="stylesheet" href="../css/style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rabina Beauty Parlor | Home</title>
+  <meta name="description" content="Rabina Beauty Parlor is Kathmandu's premier beauty destination offering haircuts, facials, threading, waxing, and bridal makeup services.">
+  <meta name="keywords" content="beauty salon Kathmandu, Nepal beauty parlor, haircut Kathmandu, facial Nepal, bridal makeup, threading waxing, Rabina Beauty">
+  <meta name="author" content="Garima Shrestha">
+  <meta name="copyright" content="2026 Rabina Beauty Parlor">
+  <meta name="robots" content="index, follow">
+  <link rel="icon" type="image/jpeg" href="images/logo.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Great+Vibes&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    <header>
-        <h1>Project 4</h1>
-        <nav>
-            <ul>
-                <li><a href="../index.html">Home</a></li>
-                <li><a href="../project1.html">Project 1</a></li>
-                <li><a href="../project2/">Project 2</a></li>
-                <li><a href="../project3/">Project 3</a></li>
-                <li><a href="../project4/">Project 4</a></li>
-            </ul>
-        </nav>
-    </header>
 
-    <main>
-        <h2>Project 4</h2>
-        <p>Coming soon.</p>
-    </main>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
 
-    <footer>
-        <a href="../index.html" class="home-btn">&#8962; Home</a>
-        <p>&copy; 2026 Garima Shrestha</p>
-    </footer>
+  <header>
+    <a href="index.html" class="brand" aria-label="Rabina Beauty Parlor — Go to homepage">
+      <img src="images/logo.jpg" alt="Rabina Beauty Parlor logo" class="brand-logo">
+      <div class="brand-text">
+        <h1>Rabina Beauty Parlor <span class="brand-training">&amp; Training Center</span></h1>
+        <p><span class="brand-ctevt">CTEVT Affiliated</span> &nbsp;&middot;&nbsp; Kathmandu's Premier Beauty Destination</p>
+      </div>
+    </a>
+  </header>
+
+  <nav aria-label="Main navigation">
+    <ul>
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="services.html">Services</a>
+        <ul>
+          <li><a href="services.html#hair">Hair Services</a></li>
+          <li><a href="services.html#skin">Skin &amp; Face</a></li>
+          <li><a href="bridal.html">Bridal Packages</a></li>
+        </ul>
+      </li>
+      <li><a href="training.html">Training</a></li>
+      <li><a href="appointment.html">Book Appointment</a></li>
+      <li><a href="about.html">About</a>
+        <ul>
+          <li><a href="about.html">Our Story</a></li>
+          <li><a href="team.html">Meet the Team</a></li>
+        </ul>
+      </li>
+      <li><a href="testimonials.html">Testimonials</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <main id="main-content">
+
+    <!-- Hero Section with hero image -->
+    <section class="hero" aria-label="Welcome banner">
+      <div class="hero-content">
+        <h2>Where Beauty Meets Care</h2>
+        <p>Kathmandu's trusted beauty parlor for haircuts, facials, threading, waxing, and stunning bridal transformations. Every visit leaves you glowing.
+        <div class="hero-actions">
+          <a href="appointment.html" class="btn btn-primary">Book Appointment</a>
+          <a href="services.html" class="btn btn-outline">Explore Services</a>
+        </div>
+      </div>
+      <img src="Project_Images/homepage.jpg" alt="Beauty salon tools and brushes" class="hero-img">
+    </section>
+
+    <!-- Featured Services -->
+    <section aria-labelledby="services-heading">
+      <div class="section-inner">
+        <div class="section-header">
+          <h2 id="services-heading">Our Signature Services</h2>
+          <div class="section-divider" aria-hidden="true"></div>
+          <p>From everyday hair care to complete bridal transformations, we offer a full range of beauty services tailored to your unique style and needs.
+        </div>
+        <div class="cards-grid">
+          <article class="card">
+            <a href="services.html#hair">
+              <img src="Project_Images/hair_service.jpg" alt="Professional stylist giving a precision haircut to a client in a bright salon" loading="lazy">
+            </a>
+            <div class="card-body">
+              <h3>Hair Services</h3>
+              <p>Precision cuts, vibrant coloring, deep conditioning, blowouts, and styling for every hair type and texture imaginable.
+              <span class="price-badge">Starting at Rs. 300</span>
+            </div>
+          </article>
+          <article class="card">
+            <a href="services.html#skin">
+              <img src="Project_Images/skin_andface.jpg" alt="Client receiving a relaxing facial treatment with natural skincare products applied to face" loading="lazy">
+            </a>
+            <div class="card-body">
+              <h3>Skin &amp; Face</h3>
+              <p>Rejuvenating facials, gentle threading, expert eyebrow shaping, and full waxing services for smooth, glowing skin.
+              <span class="price-badge">Starting at Rs. 150</span>
+            </div>
+          </article>
+          <article class="card">
+            <img src="Project_Images/bridal_packages.jpg" alt="Bride wearing elegant traditional bridal makeup with flowers in hair on wedding day" loading="lazy">
+            <div class="card-body">
+              <h3>Bridal Packages</h3>
+              <p>Complete bridal beauty packages including makeup, hair styling, mehendi application, and pre-wedding skin preparation treatments.
+              <span class="price-badge">Starting at Rs. 5,000</span>
+            </div>
+          </article>
+        </div>
+        <p class="btn-center">
+          <a href="services.html" class="btn btn-dark">View All Services &amp; Pricing</a>
+        
+      </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="bg-light" aria-labelledby="why-heading">
+      <div class="section-inner">
+        <div class="section-header">
+          <h2 id="why-heading">Why Choose Rabina Beauty?</h2>
+          <div class="section-divider" aria-hidden="true"></div>
+          <p>We combine years of professional expertise with genuine personal care to deliver results that make you look and feel your absolute best.
+        </div>
+        <div class="icon-features">
+          <div class="icon-feature">
+            <i class="fa-solid fa-scissors" aria-hidden="true"></i>
+            <h3>Expert Stylists</h3>
+            <p>Our team brings years of professional training and hands-on experience across all beauty disciplines.
+          </div>
+          <div class="icon-feature">
+            <i class="fa-solid fa-leaf" aria-hidden="true"></i>
+            <h3>Quality Products</h3>
+            <p>We use only premium, skin-safe beauty products to protect, nourish, and enhance your natural beauty.
+          </div>
+          <div class="icon-feature">
+            <i class="fa-solid fa-heart" aria-hidden="true"></i>
+            <h3>Personal Attention</h3>
+            <p>Every client receives personalized care and a customized beauty plan designed specifically for them.
+          </div>
+          <div class="icon-feature">
+            <i class="fa-solid fa-star" aria-hidden="true"></i>
+            <h3>Proven Results</h3>
+            <p>Hundreds of satisfied clients trust Rabina Beauty for consistently beautiful, long-lasting results.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonial Snippet -->
+    <section aria-labelledby="testimonial-heading">
+      <div class="section-inner">
+        <div class="section-header">
+          <h2 id="testimonial-heading">What Our Clients Say</h2>
+          <div class="section-divider" aria-hidden="true"></div>
+        </div>
+        <div class="testimonial-grid">
+          <article class="testimonial-card">
+              <h3 class="visually-hidden">Client Review</h3>
+              <p class="stars" role="img" aria-label="5 out of 5 stars">
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+            
+            <blockquote>"Rabina Beauty Parlor transformed my look completely. The staff is warm, professional, and truly talented. I have been a loyal client for three years now and always leave happy!"</blockquote>
+            <cite>— Sunita Maharjan, Kathmandu</cite>
+          </article>
+          <article class="testimonial-card">
+              <h3 class="visually-hidden">Client Review</h3>
+              <p class="stars" role="img" aria-label="5 out of 5 stars">
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+            
+            <blockquote>"I got my bridal makeup done here and it was absolutely stunning. The team listened carefully to everything I wanted and delivered results that were beyond all my expectations."</blockquote>
+            <cite>— Priya Shrestha, Lalitpur</cite>
+          </article>
+          <article class="testimonial-card">
+              <h3 class="visually-hidden">Client Review</h3>
+              <p class="stars" role="img" aria-label="5 out of 5 stars">
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+            
+            <blockquote>"Best threading and facial service in Kathmandu! The prices are very reasonable and the salon is spotlessly clean. I highly recommend this place to everyone I know."</blockquote>
+            <cite>— Anita Gurung, Bhaktapur</cite>
+          </article>
+        </div>
+        <p class="btn-center">
+          <a href="testimonials.html" class="btn btn-dark">Read More Reviews</a>
+        
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section" aria-labelledby="cta-heading">
+      <h2 id="cta-heading">Ready for Your Transformation?</h2>
+      <p>Book your appointment today and experience the Rabina Beauty difference. Walk in feeling ordinary, walk out feeling extraordinary.
+      <a href="appointment.html" class="btn btn-outline">Schedule Now
+      </a>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="footer-top">
+      <div class="footer-col">
+        <h3>Rabina Beauty Parlor</h3>
+        <p>Your trusted beauty destination in Kathmandu, Nepal. We bring out your natural beauty with professional care and genuine expertise.
+      </div>
+      <div class="footer-col">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="training.html">Training</a></li>
+          <li><a href="appointment.html">Book Appointment</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="privacypolicy.html">Privacy Policy</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>Search</h3>
+        <form action="https://duckduckgo.com/" method="get" class="footer-search" role="search" aria-label="Site search">
+          <input type="search" name="q" placeholder="Search Rabina Beauty..." aria-label="Search query">
+          <input type="hidden" name="sites" value="rabinabeautyparlor.com">
+          <button type="submit">Go</button>
+        </form>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="portfolio-back"><a href="../index.html">&#8592; CMST&nbsp;386 Portfolio</a></p>
+      <p>&copy; 2026 Rabina Beauty Parlor. All rights reserved. |
+        <a href="privacypolicy.html">Privacy Policy</a> |
+        <a href="team.html">Meet the Team</a>
+            </p>
+      <p id="datetime"></p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
 </body>
 </html>

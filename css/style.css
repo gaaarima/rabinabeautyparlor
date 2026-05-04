@@ -14,7 +14,7 @@
     --primary-light:  #dbeafe;
     --primary-muted:  #e8f2fc;
 
-    --header-bg:      #111827;
+    --header-bg:      #ADD8E6;
     --header-border:  #1f2f47;
     --nav-hover:      rgba(255,255,255,.10);
 
@@ -338,6 +338,27 @@ img {
 
 figure:hover img {
     border-color: var(--primary);
+}
+
+/* ── Back button (nav) ─────────────────────────────────────────── */
+nav ul li.nav-back {
+    margin-left: auto;   /* push to the far right */
+}
+
+nav ul li.nav-back a {
+    color:           rgba(255,255,255,.88);
+    font-size:       1.1rem;
+    padding:         4px 10px;
+    border-radius:   var(--radius-sm);
+    text-decoration: none;
+    transition:      background var(--duration) var(--ease),
+                     color      var(--duration) var(--ease);
+}
+
+nav ul li.nav-back a:hover {
+    background:      var(--nav-hover);
+    color:           #fff;
+    text-decoration: none;
 }
 
 /* ── Home button ───────────────────────────────────────────────── */
