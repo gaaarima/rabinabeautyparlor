@@ -5,156 +5,156 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description"
-        content="Project 2 Website Proposal for CMST 386 — Rabina Beauty Parlor website plan by Garima Shrestha.">
+        content="Project 2 Website Proposal for CMST 386  -  Rabina Beauty Parlor website plan by Garima Shrestha.">
     <title>Project 2 Proposal CMST 386 | Garima Shrestha</title>
     <link rel="stylesheet" href="../css/style.css">
     <style>
         /* ── Proposal meta card ── */
         .proposal-meta {
-            background:    var(--surface, #fff);
-            padding:       1rem 1.5rem;
+            background: var(--surface, #fff);
+            padding: 1rem 1.5rem;
             margin-bottom: 1.75rem;
-            border:        1px solid var(--border, #e2e8f0);
-            border-left:   4px solid var(--primary, #337ab7);
+            border: 1px solid var(--border, #203f68);
+            border-left: 4px solid var(--primary, #337ab7);
             border-radius: var(--radius, 8px);
-            box-shadow:    var(--shadow-xs, 0 1px 2px rgba(0,0,0,.06));
+            box-shadow: var(--shadow-xs, 0 1px 2px rgba(0, 0, 0, .06));
         }
 
         .proposal-meta p {
-            margin:    0.2rem 0;
+            margin: 0.2rem 0;
             font-size: 0.9rem;
-            color:     var(--text-secondary, #4b5563);
+            color: var(--text-secondary, #4b5563);
         }
 
         .proposal-meta strong {
-            color:       var(--text, #1e2939);
+            color: var(--text, #1e2939);
             font-weight: 600;
         }
 
         /* ── Section labels ── */
         .section-label {
-            display:        inline-block;
-            background:     var(--primary, #337ab7);
-            color:          #fff;
-            font-size:      0.68rem;
-            font-weight:    700;
+            display: inline-block;
+            background: var(--primary, #337ab7);
+            color: #fff;
+            font-size: 0.68rem;
+            font-weight: 700;
             letter-spacing: 0.09em;
             text-transform: uppercase;
-            padding:        3px 9px;
-            border-radius:  3px;
-            margin-bottom:  0.45rem;
+            padding: 3px 9px;
+            border-radius: 3px;
+            margin-bottom: 0.45rem;
         }
 
         /* ── Site map ── */
         .sitemap-container {
-            background:    var(--surface-alt, #f8faff);
-            padding:       1.75rem 1.25rem;
-            border:        1px solid var(--border, #e2e8f0);
+            background: var(--surface-alt, #f8faff);
+            padding: 1.75rem 1.25rem;
+            border: 1px solid var(--border, #e2e8f0);
             border-radius: var(--radius, 8px);
-            margin:        1rem 0 1.5rem;
-            overflow-x:    auto;
+            margin: 1rem 0 1.5rem;
+            overflow-x: auto;
         }
 
         .sitemap-root {
-            display:        flex;
+            display: flex;
             flex-direction: column;
-            align-items:    center;
-            min-width:      640px;
+            align-items: center;
+            min-width: 640px;
         }
 
         .sm-node {
-            background:    var(--primary, #337ab7);
-            color:         #fff;
-            padding:       7px 14px;
+            background: var(--primary, #337ab7);
+            color: #fff;
+            padding: 7px 14px;
             border-radius: 5px;
-            font-size:     0.74rem;
-            font-weight:   600;
-            text-align:    center;
-            min-width:     115px;
+            font-size: 0.74rem;
+            font-weight: 600;
+            text-align: center;
+            min-width: 115px;
             letter-spacing: .02em;
-            box-shadow:    0 2px 6px rgba(51,122,183,.25);
+            box-shadow: 0 2px 6px rgba(51, 122, 183, .25);
         }
 
         .sm-home {
             background: #1a3f6f;
-            min-width:  155px;
-            font-size:  0.84rem;
-            box-shadow: 0 2px 8px rgba(26,63,111,.30);
+            min-width: 155px;
+            font-size: 0.84rem;
+            box-shadow: 0 2px 8px rgba(26, 63, 111, .30);
         }
 
         .sm-connector {
-            width:      2px;
-            height:     20px;
-            background: #94a3b8;
+            width: 2px;
+            height: 20px;
+            background: #2165c3;
         }
 
         .sm-level-row {
-            display:         flex;
-            gap:             8px;
-            align-items:     flex-start;
+            display: flex;
+            gap: 8px;
+            align-items: flex-start;
             justify-content: center;
         }
 
         .sm-branch {
-            display:        flex;
+            display: flex;
             flex-direction: column;
-            align-items:    center;
+            align-items: center;
         }
 
         .sm-branch-connector {
-            width:      2px;
-            height:     16px;
+            width: 2px;
+            height: 16px;
             background: #94a3b8;
         }
 
         .sm-sub-list {
-            display:        flex;
+            display: flex;
             flex-direction: column;
-            gap:            4px;
+            gap: 4px;
         }
 
         .sm-leaf {
-            background:    #dbeafe;
-            color:         #1e3a5f;
-            padding:       4px 9px;
+            background: #245ba4;
+            color: #1e3a5f;
+            padding: 4px 9px;
             border-radius: 4px;
-            font-size:     0.66rem;
-            font-weight:   500;
-            text-align:    center;
-            min-width:     100px;
-            border:        1px solid #bfdbfe;
+            font-size: 0.66rem;
+            font-weight: 500;
+            text-align: center;
+            min-width: 100px;
+            border: 1px solid #bfdbfe;
         }
 
         /* ── Tables ── */
         .maint-table,
         .pages-table {
-            width:           100%;
+            width: 100%;
             border-collapse: collapse;
-            margin:          1rem 0 1.25rem;
-            font-size:       0.875rem;
-            border-radius:   var(--radius, 8px);
-            overflow:        hidden;
-            box-shadow:      var(--shadow-sm, 0 1px 4px rgba(0,0,0,.07));
+            margin: 1rem 0 1.25rem;
+            font-size: 0.875rem;
+            border-radius: var(--radius, 8px);
+            overflow: hidden;
+            box-shadow: var(--shadow-sm, 0 1px 4px rgba(0, 0, 0, .07));
         }
 
         .maint-table th,
         .pages-table th {
-            background:     var(--primary, #337ab7);
-            color:          #fff;
-            padding:        10px 14px;
-            text-align:     left;
-            font-weight:    600;
-            font-size:      0.8rem;
+            background: var(--primary, #337ab7);
+            color: #fff;
+            padding: 10px 14px;
+            text-align: left;
+            font-weight: 600;
+            font-size: 0.8rem;
             letter-spacing: .04em;
             text-transform: uppercase;
         }
 
         .maint-table td,
         .pages-table td {
-            padding:        9px 14px;
-            border-bottom:  1px solid var(--border, #e2e8f0);
+            padding: 9px 14px;
+            border-bottom: 1px solid var(--border, #e2e8f0);
             vertical-align: top;
-            color:          var(--text-secondary, #4b5563);
+            color: var(--text-secondary, #4b5563);
         }
 
         .maint-table tr:last-child td,
@@ -175,529 +175,567 @@
         section h2 {
             margin-top: 0.25rem;
         }
+
+        /* ── Wireframe figure ── */
+        .wireframe-figure {
+            display: block;
+            margin: 1rem 0 0;
+            padding: 1rem;
+            background: var(--surface-alt, #041130);
+            border: 1px solid var(--border, #e2e8f0);
+            border-radius: var(--radius, 8px);
+            text-align: center;
+        }
+
+        .wireframe-figure img {
+            width: 100%;
+            height: auto;
+            max-width: 100%;
+            border: none;
+            border-radius: var(--radius-sm, 4px);
+            object-fit: contain;
+            display: block;
+            margin: 0 auto;
+        }
+
+        .wireframe-figure figcaption {
+            margin-top: 0.6rem;
+            font-size: 0.82rem;
+            color: var(--text-muted, #9ca3af);
+            font-style: italic;
+            max-width: 100%;
+        }
     </style>
 </head>
 
-<body>
-    <header>
-        <h1>CMST 386 Project 2</h1>
-        <nav>
-            <ul>
-                <li><a href="../index.html">Home</a></li>
-                <li><a href="../project1.html">Project 1</a></li>
-                <li><a href="../project2/">Project 2</a></li>
-                <li><a href="../project3/">Project 3</a></li>
-                <li><a href="../project4/">Project 4</a></li>
-            </ul>
-        </nav>
-    </header>
+<nav>
+    <ul>
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="../project1.html">Project 1</a></li>
+        <li><a href="../project2/">Project 2</a></li>
+        <li><a href="../project3/">Project 3</a></li>
+        <li><a href="../project4/">Project 4</a></li>
+        <li class="nav-back"><a href="#" onclick="history.back(); return false;" aria-label="Go back">&#8592; Back</a></li>
+    </ul>
+</nav>
+</header>
 
-    <main>
-        <div class="proposal-meta">
-            <p><strong>Name:</strong> Garima Shrestha</p>
-            <p><strong>Course:</strong> CMST 386</p>
-            <p><strong>Assignment:</strong> Project 2 Website Proposal</p>
-            <p><strong>Date:</strong> March 31, 2026</p>
-        </div>
+<main>
+    <div class="proposal-meta">
+        <p><strong>Name:</strong> Garima Shrestha</p>
+        <p><strong>Course:</strong> CMST 386</p>
+        <p><strong>Assignment:</strong> Project 2 Website Proposal</p>
+        <p><strong>Date:</strong> March 31, 2026</p>
+    </div>
 
-        <h2>Website Proposal: Rabina Beauty Parlor</h2>
+    <h2>Website Proposal: Rabina Beauty Parlor</h2>
 
-        <!-- 1. Client and Topic -->
-        <section>
-            <span class="section-label">Section 1 — Client and Topic</span>
-            <h2>Client and Topic</h2>
-            <p>I am creating <strong>a website for a business my mom owns</strong>: <em>Rabina Beauty Parlor</em>,
-                a full-service beauty salon located in Kathmandu, Nepal. The parlor offers a wide range of
-                professional beauty services including threading, men's and women's haircuts and styling, coloring,
-                facials, waxing, and bridal makeup. The owner, Sulochana, has built a loyal local clientele through
-                word of mouth and being in business for over a decade but currently lacks a dedicated professional
-                website. A well-designed website will help the business attract new clients, allow visitors to browse
-                services and pricing, book appointments online, and establish a credible, polished online presence
-                that reflects the quality of the work Sulochana and her team provide.</p>
-        </section>
+    <!-- 1. Client and Topic -->
+    <section>
+        <span class="section-label">Section 1  -  Client and Topic</span>
+        <h2>Client and Topic</h2>
+        <p>I am creating <strong>a website for a business my mom owns</strong>: <em>Rabina Beauty Parlor</em>,
+            a full-service beauty salon located in Kathmandu, Nepal. The parlor offers a wide range of
+            professional beauty services including threading, men's and women's haircuts and styling, coloring,
+            facials, waxing, and bridal makeup. The owner, Sulochana, has built a loyal local clientele through
+            word of mouth and being in business for over a decade but currently lacks a dedicated professional
+            website. A well-designed website will help the business attract new clients, allow visitors to browse
+            services and pricing, book appointments online, and establish a credible, polished online presence
+            that reflects the quality of the work Sulochana and her team provide.</p>
+    </section>
 
-        <!-- 2. Development Process -->
-        <section>
-            <span class="section-label">Section 2 — Development Process and Engagement</span>
-            <h2>Development Process and Engagement</h2>
-            <p>I am making this website for Sulochana, the owner of Rabina Beauty Parlor. To involve her
-                throughout the development process, I will begin with a detailed kickoff meeting to discuss her
-                vision for the website, the services she wants to highlight, her preferred aesthetic (colors, mood,
-                style), and any specific features she needs, such as online booking or a gallery of her work.</p>
-            <p>After the kickoff, I will gather her existing brand materials like logo, any photos of the salon and
-                finished work, and social media handles and review competing salons' websites together to identify
-                what she likes and dislikes. I will present wireframes and mockups at each milestone for her written
-                approval before proceeding to the next phase. A staging version of the site will be shared via a
-                private URL so she can review the real design in the browser before launch. All content — service
-                descriptions, pricing, team bios — will be written in draft form and sent to Sulochana for review
-                and correction. Her feedback will be documented and incorporated before the site goes live, ensuring
-                the final product accurately represents her business and meets her expectations.</p>
-        </section>
+    <!-- 2. Development Process -->
+    <section>
+        <span class="section-label">Section 2  -  Development Process and Engagement</span>
+        <h2>Development Process and Engagement</h2>
+        <p>I am making this website for Sulochana, the owner of Rabina Beauty Parlor. To involve her
+            throughout the development process, I will begin with a detailed kickoff meeting to discuss her
+            vision for the website, the services she wants to highlight, her preferred aesthetic (colors, mood,
+            style), and any specific features she needs, such as online booking or a gallery of her work.</p>
+        <p>After the kickoff, I will gather her existing brand materials like logo, any photos of the salon and
+            finished work, and social media handles and review competing salons' websites together to identify
+            what she likes and dislikes. I will present wireframes and mockups at each milestone for her written
+            approval before proceeding to the next phase. A staging version of the site will be shared via a
+            private URL so she can review the real design in the browser before launch. All content  -  service
+            descriptions, pricing, team bios  -  will be written in draft form and sent to Sulochana for review
+            and correction. Her feedback will be documented and incorporated before the site goes live, ensuring
+            the final product accurately represents her business and meets her expectations.</p>
+    </section>
 
-        <!-- 3. Testing -->
-        <section>
-            <span class="section-label">Section 3 — Testing</span>
-            <h2>Testing</h2>
-            <p>Before launch, I will carry out a comprehensive testing process to confirm that every component of the
-                website works correctly and that the site meets all requirements identified during development with
-                the client.</p>
-            <p><strong>Navigation and link testing:</strong> Every menu link, footer link, call-to-action button, and
-                in-text hyperlink will be clicked to verify it leads to the correct destination. I will confirm there
-                are no broken links or 404 errors anywhere on the site.</p>
-            <p><strong>Form and booking testing:</strong> The appointment request form and the contact form will be
-                submitted with both valid and intentionally invalid data to verify that validation messages appear as
-                expected and that successful submissions trigger a confirmation message. If a third-party booking
-                widget like Booksy is embedded, I will complete a test booking end-to-end.</p>
-            <p><strong>Responsive layout testing:</strong> The site will be tested at mobile (375px), tablet (768px),
-                and desktop (1280px+) viewport widths. The gallery, service cards, and navigation must all display
-                and reflow correctly at each breakpoint. All images will be verified to load properly and display at
-                the correct proportions.</p>
-            <p><strong>Client review testing:</strong> I will walk Sulochana through the completed staging site and
-                ask her to verify that all services, prices, hours, and contact information are accurate and up to
-                date before launch.</p>
-            <p><strong>Browsers included in testing:</strong> Google Chrome, Mozilla Firefox, Apple Safari, Microsoft
-                Edge, Chrome on Android, and Safari on iOS.</p>
-        </section>
+    <!-- 3. Testing -->
+    <section>
+        <span class="section-label">Section 3  -  Testing</span>
+        <h2>Testing</h2>
+        <p>Before launch, I will carry out a comprehensive testing process to confirm that every component of the
+            website works correctly and that the site meets all requirements identified during development with
+            the client.</p>
+        <p><strong>Navigation and link testing:</strong> Every menu link, footer link, call-to-action button, and
+            in-text hyperlink will be clicked to verify it leads to the correct destination. I will confirm there
+            are no broken links or 404 errors anywhere on the site.</p>
+        <p><strong>Form and booking testing:</strong> The appointment request form and the contact form will be
+            submitted with both valid and intentionally invalid data to verify that validation messages appear as
+            expected and that successful submissions trigger a confirmation message. If a third-party booking
+            widget like Booksy is embedded, I will complete a test booking end-to-end.</p>
+        <p><strong>Responsive layout testing:</strong> The site will be tested at mobile (375px), tablet (768px),
+            and desktop (1280px+) viewport widths. The gallery, service cards, and navigation must all display
+            and reflow correctly at each breakpoint. All images will be verified to load properly and display at
+            the correct proportions.</p>
+        <p><strong>Client review testing:</strong> I will walk Sulochana through the completed staging site and
+            ask her to verify that all services, prices, hours, and contact information are accurate and up to
+            date before launch.</p>
+        <p><strong>Browsers included in testing:</strong> Google Chrome, Mozilla Firefox, Apple Safari, Microsoft
+            Edge, Chrome on Android, and Safari on iOS.</p>
+    </section>
 
-        <!-- 4. Description -->
-        <section>
-            <span class="section-label">Section 4 — Description</span>
-            <h2>Description</h2>
+    <!-- 4. Description -->
+    <section>
+        <span class="section-label">Section 4  -  Description</span>
+        <h2>Description</h2>
 
-            <h3>About the Business</h3>
-            <p>Rabina Beauty Parlor is a full-service beauty salon located in Kathmandu, Nepal. The business was
-                founded by Sulochana, a licensed cosmetologist with over ten years of all-round professional
-                experience. The salon offers a comprehensive menu of beauty services: haircuts, blowouts, hair
-                coloring and highlights, keratin treatments, facials, eyebrow threading and tinting, waxing,
-                manicures and pedicures, and full bridal and special occasion makeup. The parlor is known for its
-                welcoming atmosphere, skilled staff, and ability to work with a wide range of hair textures and skin
-                tones, serving a diverse clientele that reflects Nepal's diverse population. The goal of the business
-                is to be the go-to neighborhood beauty destination for residents of Kathmandu who want high-quality,
-                personalized beauty services in a warm and inclusive environment.</p>
+        <h3>About the Business</h3>
+        <p>Rabina Beauty Parlor is a full-service beauty salon located in Kathmandu, Nepal. The business was
+            founded by Sulochana, a licensed cosmetologist with over ten years of all-round professional
+            experience. The salon offers a comprehensive menu of beauty services: haircuts, blowouts, hair
+            coloring and highlights, keratin treatments, facials, eyebrow threading and tinting, waxing,
+            manicures and pedicures, and full bridal and special occasion makeup. The parlor is known for its
+            welcoming atmosphere, skilled staff, and ability to work with a wide range of hair textures and skin
+            tones, serving a diverse clientele that reflects Nepal's diverse population. The goal of the business
+            is to be the go-to neighborhood beauty destination for residents of Kathmandu who want high-quality,
+            personalized beauty services in a warm and inclusive environment.</p>
 
-            <h3>Purpose of the Website</h3>
-            <p>The website's purpose is to serve as a professional digital storefront for Rabina Beauty Parlor. It
-                must allow potential clients to discover the salon online, explore the full service menu and pricing,
-                view a gallery of the stylists' work, and book or request an appointment without needing to call. It
-                must also communicate the salon's brand identity — its inclusive, friendly, and skilled team — and
-                distinguish Rabina Beauty Parlor from the hundreds of competing salons in the Kathmandu area.</p>
+        <h3>Purpose of the Website</h3>
+        <p>The website's purpose is to serve as a professional digital storefront for Rabina Beauty Parlor. It
+            must allow potential clients to discover the salon online, explore the full service menu and pricing,
+            view a gallery of the stylists' work, and book or request an appointment without needing to call. It
+            must also communicate the salon's brand identity  -  its inclusive, friendly, and skilled team  -  and
+            distinguish Rabina Beauty Parlor from the hundreds of competing salons in the Kathmandu area.</p>
 
-            <h3>Target Audience</h3>
-            <p>The target audience has two primary segments:</p>
-            <ol>
-                <li><strong>Existing and prospective local clients</strong> — primarily women aged 18–55 living in
-                    Kathmandu, though the salon welcomes all genders and ages. Income levels range from middle to
-                    upper-middle class. With evolving technology and people preferring to book appointments online,
-                    most clients in this segment are comfortable with mobile technology and will search for and book
-                    salon appointments on their smartphones, making a mobile-optimized design essential. They are
-                    influenced by visual content like before-and-after photos, Instagram-style gallery images, and
-                    want to see evidence of the stylist's skill before booking. Price transparency is also important
-                    to this segment.</li>
-                <li><strong>Bridal and special occasion clients</strong> — women aged 22–45 planning a wedding or a
-                    major event such as a cultural celebration or graduation. This segment often involves multiple
-                    services booked together (hair + makeup + nails) and the need to plan further in advance. They
-                    require detailed information about bridal packages, availability, and pricing. They are highly
-                    influenced by portfolio images and testimonials from other brides.</li>
-            </ol>
+        <h3>Target Audience</h3>
+        <p>The target audience has two primary segments:</p>
+        <ol>
+            <li><strong>Existing and prospective local clients</strong>  -  primarily women aged 18–55 living in
+                Kathmandu, though the salon welcomes all genders and ages. Income levels range from middle to
+                upper-middle class. With evolving technology and people preferring to book appointments online,
+                most clients in this segment are comfortable with mobile technology and will search for and book
+                salon appointments on their smartphones, making a mobile-optimized design essential. They are
+                influenced by visual content like before-and-after photos, Instagram-style gallery images, and
+                want to see evidence of the stylist's skill before booking. Price transparency is also important
+                to this segment.</li>
+            <li><strong>Bridal and special occasion clients</strong>  -  women aged 22–45 planning a wedding or a
+                major event such as a cultural celebration or graduation. This segment often involves multiple
+                services booked together (hair + makeup + nails) and the need to plan further in advance. They
+                require detailed information about bridal packages, availability, and pricing. They are highly
+                influenced by portfolio images and testimonials from other brides.</li>
+        </ol>
 
-            <h3>Impact of Target Audience on Development</h3>
-            <p>Knowing the target audience directly shapes design decisions. Because most visitors will arrive on a
-                smartphone, the site must use a mobile-first responsive layout with large, easy-to-tap buttons and a
-                streamlined navigation. The design aesthetic must feel modern, warm, and appealing — soft colors,
-                clean typography, and high-quality photography to resonate with a beauty-conscious audience. Since
-                the audience is visually driven, the gallery and before-and-after photos must be prominently featured
-                and load quickly. Price transparency on the Services page reduces the friction of having to call to
-                ask about costs, which is a known barrier for new salon clients. Including client testimonials builds
-                trust for visitors who have never visited the salon in person.</p>
+        <h3>Impact of Target Audience on Development</h3>
+        <p>Knowing the target audience directly shapes design decisions. Because most visitors will arrive on a
+            smartphone, the site must use a mobile-first responsive layout with large, easy-to-tap buttons and a
+            streamlined navigation. The design aesthetic must feel modern, warm, and appealing  -  soft colors,
+            clean typography, and high-quality photography to resonate with a beauty-conscious audience. Since
+            the audience is visually driven, the gallery and before-and-after photos must be prominently featured
+            and load quickly. Price transparency on the Services page reduces the friction of having to call to
+            ask about costs, which is a known barrier for new salon clients. Including client testimonials builds
+            trust for visitors who have never visited the salon in person.</p>
 
-            <h3>Original Content I Will Create</h3>
-            <ul>
-                <li>All page copy — service descriptions, about text, and calls to action</li>
-                <li>Custom HTML/CSS page layouts and responsive design system</li>
-                <li>Custom logo for the salon</li>
-                <li>Original photography of the salon interior, team portraits, and finished work (with client
-                    consent)</li>
-                <li>Before-and-after gallery images (with written client consent)</li>
-                <li>CSS-styled service cards and pricing layout</li>
-            </ul>
+        <h3>Original Content I Will Create</h3>
+        <ul>
+            <li>All page copy  -  service descriptions, about text, and calls to action</li>
+            <li>Custom HTML/CSS page layouts and responsive design system</li>
+            <li>Custom logo for the salon</li>
+            <li>Original photography of the salon interior, team portraits, and finished work (with client
+                consent)</li>
+            <li>Before-and-after gallery images (with written client consent)</li>
+            <li>CSS-styled service cards and pricing layout</li>
+        </ul>
 
-            <h3>Content Obtained from External Sources</h3>
-            <ul>
-                <li>Existing brand colors and any printed marketing materials</li>
-                <li>Client testimonials and reviews (with each client's permission)</li>
-            </ul>
+        <h3>Content Obtained from External Sources</h3>
+        <ul>
+            <li>Existing brand colors and any printed marketing materials</li>
+            <li>Client testimonials and reviews (with each client's permission)</li>
+        </ul>
 
-            <h3>Content Update Frequency</h3>
-            <p>Service menus and pricing will be reviewed and updated whenever prices change, at minimum quarterly.
-                Gallery images will be added monthly as new work is completed. Staff bios and availability will be
-                updated as team composition changes. News, promotions, and seasonal offers will be posted as they
-                occur, approximately once or twice per month.</p>
-        </section>
+        <h3>Content Update Frequency</h3>
+        <p>Service menus and pricing will be reviewed and updated whenever prices change, at minimum quarterly.
+            Gallery images will be added monthly as new work is completed. Staff bios and availability will be
+            updated as team composition changes. News, promotions, and seasonal offers will be posted as they
+            occur, approximately once or twice per month.</p>
+    </section>
 
-        <!-- 5. Growth and Maintenance -->
-        <section>
-            <span class="section-label">Section 5 — Growth and Maintenance</span>
-            <h2>Growth and Maintenance</h2>
-            <p>As Rabina Beauty Parlor grows, the website can scale with the business. New services such as lash
-                extensions, microblading, or a product retail section can be added to the Services page as
-                sub-sections without restructuring navigation. If Sulochana expands her team, a dedicated "Our
-                Stylists" page with individual bios, specialty areas, and portfolio links can be added under About.
-                A blog section focused on beauty tips, trending styles, and product recommendations would add regular
-                fresh content that improves search engine ranking and gives visitors a reason to return to the site.
-                In the longer term, an e-commerce section for selling retail haircare and skincare products could be
-                added to grow revenue beyond in-chair services.</p>
-            <p>To make maintenance easy from day one, I will use a consistent, modular HTML/CSS structure across all
-                pages with a single shared external stylesheet. Clear HTML comments will label every major section of
-                each page so Rabina or a future web assistant can find and update content quickly. All images will be
-                compressed, named descriptively, and stored in an organized <code>/images</code> folder with
-                subfolders by category (gallery, team, services).</p>
+    <!-- 5. Growth and Maintenance -->
+    <section>
+        <span class="section-label">Section 5  -  Growth and Maintenance</span>
+        <h2>Growth and Maintenance</h2>
+        <p>As Rabina Beauty Parlor grows, the website can scale with the business. New services such as lash
+            extensions, microblading, or a product retail section can be added to the Services page as
+            sub-sections without restructuring navigation. If Sulochana expands her team, a dedicated "Our
+            Stylists" page with individual bios, specialty areas, and portfolio links can be added under About.
+            A blog section focused on beauty tips, trending styles, and product recommendations would add regular
+            fresh content that improves search engine ranking and gives visitors a reason to return to the site.
+            In the longer term, an e-commerce section for selling retail haircare and skincare products could be
+            added to grow revenue beyond in-chair services.</p>
+        <p>To make maintenance easy from day one, I will use a consistent, modular HTML/CSS structure across all
+            pages with a single shared external stylesheet. Clear HTML comments will label every major section of
+            each page so Rabina or a future web assistant can find and update content quickly. All images will be
+            compressed, named descriptively, and stored in an organized <code>/images</code> folder with
+            subfolders by category (gallery, team, services).</p>
 
-            <table class="maint-table">
-                <thead>
-                    <tr>
-                        <th>Maintenance Task</th>
-                        <th>Frequency</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr>
-                        <td>Review and update service menu and pricing</td>
-                        <td>Quarterly (or when prices change)</td>
-                    </tr>
-                    <tr>
-                        <td>Add new gallery photos of recent work</td>
-                        <td>Monthly</td>
-                    </tr>
-                    <tr>
-                        <td>Post new promotions, seasonal offers, or news</td>
-                        <td>As needed (1–2 times per month)</td>
-                    </tr>
-                    <tr>
-                        <td>Check all navigation links and buttons for broken URLs</td>
-                        <td>Monthly</td>
-                    </tr>
-                    <tr>
-                        <td>Update staff bios, photos, and team page</td>
-                        <td>As needed (staffing changes)</td>
-                    </tr>
-                    <tr>
-                        <td>Verify booking widget is functioning correctly</td>
-                        <td>Monthly</td>
-                    </tr>
-                    <tr>
-                        <td>Renew domain name registration</td>
-                        <td>Annually</td>
-                    </tr>
-                    <tr>
-                        <td>Renew SSL/TLS certificate (if not auto-renewed)</td>
-                        <td>Annually</td>
-                    </tr>
-                    <tr>
-                        <td>Review Google Analytics for traffic and user behavior</td>
-                        <td>Quarterly</td>
-                    </tr>
-                    <tr>
-                        <td>Back up website files</td>
-                        <td>Weekly (automated)</td>
-                    </tr>
-                </tbody>
-            </table>
-        </section>
+        <table class="maint-table">
+            <thead>
+                <tr>
+                    <th>Maintenance Task</th>
+                    <th>Frequency</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Review and update service menu and pricing</td>
+                    <td>Quarterly (or when prices change)</td>
+                </tr>
+                <tr>
+                    <td>Add new gallery photos of recent work</td>
+                    <td>Monthly</td>
+                </tr>
+                <tr>
+                    <td>Post new promotions, seasonal offers, or news</td>
+                    <td>As needed (1–2 times per month)</td>
+                </tr>
+                <tr>
+                    <td>Check all navigation links and buttons for broken URLs</td>
+                    <td>Monthly</td>
+                </tr>
+                <tr>
+                    <td>Update staff bios, photos, and team page</td>
+                    <td>As needed (staffing changes)</td>
+                </tr>
+                <tr>
+                    <td>Verify booking widget is functioning correctly</td>
+                    <td>Monthly</td>
+                </tr>
+                <tr>
+                    <td>Renew domain name registration</td>
+                    <td>Annually</td>
+                </tr>
+                <tr>
+                    <td>Renew SSL/TLS certificate (if not auto-renewed)</td>
+                    <td>Annually</td>
+                </tr>
+                <tr>
+                    <td>Review Google Analytics for traffic and user behavior</td>
+                    <td>Quarterly</td>
+                </tr>
+                <tr>
+                    <td>Back up website files</td>
+                    <td>Weekly (automated)</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
 
-        <!-- 6. Organization -->
-        <section>
-            <span class="section-label">Section 6 — Organization</span>
-            <h2>Organization</h2>
+    <!-- 6. Organization -->
+    <section>
+        <span class="section-label">Section 6  -  Organization</span>
+        <h2>Organization</h2>
 
-            <h3>Pages, Sub-Topics, and Navigation</h3>
-            <p>The website will be organized into seven main pages. On desktop, a horizontal navigation bar will list
-                all primary links. The "Services" link will have a dropdown sub-menu grouping services by category
-                (Hair, Skin &amp; Face, Bridal). On mobile, the navigation collapses into a hamburger menu. A
-                persistent footer on every page will include the salon address, phone number, hours of operation,
-                social media links, and a "Book Now" button so a visitor can always book from any page.</p>
+        <h3>Pages, Sub-Topics, and Navigation</h3>
+        <p>The website will be organized into seven main pages. On desktop, a horizontal navigation bar will list
+            all primary links. The "Services" link will have a dropdown sub-menu grouping services by category
+            (Hair, Skin &amp; Face, Bridal). On mobile, the navigation collapses into a hamburger menu. A
+            persistent footer on every page will include the salon address, phone number, hours of operation,
+            social media links, and a "Book Now" button so a visitor can always book from any page.</p>
 
-            <table class="pages-table">
-                <thead>
-                    <tr>
-                        <th>Page</th>
-                        <th>Key Content</th>
-                        <th>Primary Audience</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr>
-                        <td><strong>Home</strong></td>
-                        <td>Hero image of salon or finished work, tagline, "Book Now" CTA, featured services, short
-                            about snippet, client testimonials, Instagram feed preview</td>
-                        <td>All visitors</td>
-                    </tr>
-                    <tr>
-                        <td><strong>Services</strong></td>
-                        <td>Full service menu organized by category (Hair, Skin &amp; Face, Bridal) with descriptions
-                            and starting prices</td>
-                        <td>New and returning clients</td>
-                    </tr>
-                    <tr>
-                        <td><strong>Gallery</strong></td>
-                        <td>Photo grid of before-and-after work, finished styles, nail art, bridal looks</td>
-                        <td>New clients, bridal clients</td>
-                    </tr>
-                    <tr>
-                        <td><strong>Book Appointment</strong></td>
-                        <td>Embedded third-party booking widget (Vagaro or Booksy) or appointment request form</td>
-                        <td>All clients</td>
-                    </tr>
-                    <tr>
-                        <td><strong>About</strong></td>
-                        <td>Sulochana's story and credentials, team bios and photos, salon philosophy</td>
-                        <td>New clients, bridal clients</td>
-                    </tr>
-                    <tr>
-                        <td><strong>Testimonials</strong></td>
-                        <td>Written client reviews and star ratings; embedded Google or Yelp review widget</td>
-                        <td>New clients researching the salon</td>
-                    </tr>
-                    <tr>
-                        <td><strong>Contact</strong></td>
-                        <td>Contact form, salon address, phone number, hours of operation, embedded Google Map</td>
-                        <td>All visitors</td>
-                    </tr>
-                </tbody>
-            </table>
+        <table class="pages-table">
+            <thead>
+                <tr>
+                    <th>Page</th>
+                    <th>Key Content</th>
+                    <th>Primary Audience</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>Home</strong></td>
+                    <td>Hero image of salon or finished work, tagline, "Book Now" CTA, featured services, short
+                        about snippet, client testimonials, Instagram feed preview</td>
+                    <td>All visitors</td>
+                </tr>
+                <tr>
+                    <td><strong>Services</strong></td>
+                    <td>Full service menu organized by category (Hair, Skin &amp; Face, Bridal) with descriptions
+                        and starting prices</td>
+                    <td>New and returning clients</td>
+                </tr>
+                <tr>
+                    <td><strong>Gallery</strong></td>
+                    <td>Photo grid of before-and-after work, finished styles, nail art, bridal looks</td>
+                    <td>New clients, bridal clients</td>
+                </tr>
+                <tr>
+                    <td><strong>Book Appointment</strong></td>
+                    <td>Embedded third-party booking widget (Vagaro or Booksy) or appointment request form</td>
+                    <td>All clients</td>
+                </tr>
+                <tr>
+                    <td><strong>About</strong></td>
+                    <td>Sulochana's story and credentials, team bios and photos, salon philosophy</td>
+                    <td>New clients, bridal clients</td>
+                </tr>
+                <tr>
+                    <td><strong>Testimonials</strong></td>
+                    <td>Written client reviews and star ratings; embedded Google or Yelp review widget</td>
+                    <td>New clients researching the salon</td>
+                </tr>
+                <tr>
+                    <td><strong>Contact</strong></td>
+                    <td>Contact form, salon address, phone number, hours of operation, embedded Google Map</td>
+                    <td>All visitors</td>
+                </tr>
+            </tbody>
+        </table>
 
-            <!-- Site Map -->
-            <h3>Site Map / Flowchart</h3>
-            <div class="sitemap-container">
-                <div class="sitemap-root">
-                    <div class="sm-node sm-home">HOME</div>
-                    <div class="sm-connector"></div>
-                    <div class="sm-level-row">
+        <!-- Site Map -->
+        <h3>Site Map / Flowchart</h3>
+        <div class="sitemap-container">
 
-                        <div class="sm-branch">
-                            <div class="sm-branch-connector"></div>
-                            <div class="sm-node">Services</div>
-                            <div class="sm-branch-connector"></div>
-                            <div class="sm-sub-list">
-                                <div class="sm-leaf">Hair</div>
-                                <div class="sm-leaf">Skin &amp; Face</div>
-                                <div class="sm-leaf">Bridal</div>
-                            </div>
+            <div class="sitemap-root">
+                <div class="sm-node sm-home">HOME</div>
+                <div class="sm-connector"></div>
+                <div class="sm-level-row">
+
+                    <div class="sm-branch">
+                        <div class="sm-branch-connector"></div>
+                        <div class="sm-node">Services</div>
+                        <div class="sm-branch-connector"></div>
+                        <div class="sm-sub-list">
+                            <div class="sm-leaf">Hair</div>
+                            <div class="sm-leaf">Skin &amp; Face</div>
+                            <div class="sm-leaf">Bridal</div>
                         </div>
-
-                        <div class="sm-branch">
-                            <div class="sm-branch-connector"></div>
-                            <div class="sm-node">Gallery</div>
-                        </div>
-
-                        <div class="sm-branch">
-                            <div class="sm-branch-connector"></div>
-                            <div class="sm-node">Book Appointment</div>
-                        </div>
-
-                        <div class="sm-branch">
-                            <div class="sm-branch-connector"></div>
-                            <div class="sm-node">About</div>
-                            <div class="sm-branch-connector"></div>
-                            <div class="sm-sub-list">
-                                <div class="sm-leaf">Our Story</div>
-                                <div class="sm-leaf">Meet the Team</div>
-                            </div>
-                        </div>
-
-                        <div class="sm-branch">
-                            <div class="sm-branch-connector"></div>
-                            <div class="sm-node">Testimonials</div>
-                        </div>
-
-                        <div class="sm-branch">
-                            <div class="sm-branch-connector"></div>
-                            <div class="sm-node">Contact</div>
-                        </div>
-
                     </div>
+
+                    <div class="sm-branch">
+                        <div class="sm-branch-connector"></div>
+                        <div class="sm-node">Gallery</div>
+                    </div>
+
+                    <div class="sm-branch">
+                        <div class="sm-branch-connector"></div>
+                        <div class="sm-node">Book Appointment</div>
+                    </div>
+
+                    <div class="sm-branch">
+                        <div class="sm-branch-connector"></div>
+                        <div class="sm-node">About</div>
+                        <div class="sm-branch-connector"></div>
+                        <div class="sm-sub-list">
+                            <div class="sm-leaf">Our Story</div>
+                            <div class="sm-leaf">Meet the Team</div>
+                        </div>
+                    </div>
+
+                    <div class="sm-branch">
+                        <div class="sm-branch-connector"></div>
+                        <div class="sm-node">Testimonials</div>
+                    </div>
+
+                    <div class="sm-branch">
+                        <div class="sm-branch-connector"></div>
+                        <div class="sm-node">Contact</div>
+                    </div>
+
                 </div>
             </div>
-        </section>
+        </div>
 
-        <!-- 7. Security -->
-        <section>
-            <span class="section-label">Section 7 — Security</span>
-            <h2>Security</h2>
-            <p>The initial version of the website will <strong>not include a direct e-commerce
-                    component</strong>. If gift card sales are added in the future, they will be handled through a
-                trusted third-party payment processor (such as Square or Stripe) so that no sensitive payment card
-                data ever reaches Sulochana's own server. All content on the website will be <strong>publicly
-                    accessible without a password</strong> — there is no need to restrict any content behind a login,
-                as the goal is maximum visibility for the salon. Users will not need to create accounts; appointment
-                booking will be handled by an embedded third-party widget (such as Vagaro or Booksy), which manages
-                its own account security.</p>
-            <p>As the designer and developer, I will take the following specific security steps:</p>
-            <ul>
-                <li><strong>Implement HTTPS</strong> by enabling a free SSL/TLS certificate (via Let's Encrypt
-                    through the hosting provider) to encrypt all data in transit, including any form submissions.</li>
-                <li><strong>Sanitize all form inputs server-side</strong> to prevent cross-site scripting (XSS)
-                    attacks and injection vulnerabilities. Client-side validation will serve as a usability aid only,
-                    not as the primary security control.</li>
-                <li><strong>Add a CAPTCHA</strong> (hCaptcha or Google reCAPTCHA) to the contact form to prevent
-                    spam bot submissions.</li>
-                <li><strong>Avoid displaying the salon's email address as plain text</strong> in the HTML source; use
-                    a contact form or obfuscated link to deter email harvesting.</li>
-                <li><strong>Set correct file permissions</strong> on the server so configuration files and
-                    directories outside the web root are not publicly accessible.</li>
-                <li><strong>Keep any server-side scripts or plugins updated</strong> to the latest
-                    security-patched versions to close known vulnerabilities.</li>
-            </ul>
-        </section>
+        <!-- Wireframe -->
+        <h3>Page Wireframes</h3>
+        <figure class="wireframe-figure">
+            <img src="Image/Wireframe.png"
+                alt="Wireframe mockups for all pages of the Rabina Beauty Parlor website, showing layout sketches for Home, Services, Book Appointment, Appointment Scheduler, Testimonials, About, Our Story, Meet the Team, Gallery, Contact, Hair, Skin and Face, and Bridal pages.">
+            <figcaption>Low-fidelity wireframes for the Rabina Beauty Parlor website.</figcaption>
+        </figure>
 
-        <!-- 8. Web Hosting -->
-        <section>
-            <span class="section-label">Section 8 — Web Hosting</span>
-            <h2>Web Hosting</h2>
+    </section>
 
-            <h3>Criteria for Selecting a Web Host</h3>
-            <p>Rather than selecting a host arbitrarily, I will evaluate candidates against a defined set of criteria
-                tailored to the needs of a small business website:</p>
-            <ol>
-                <li><strong>Uptime guarantee:</strong> A documented 99.9% or higher uptime guarantee in the host's
-                    Service Level Agreement. A salon's website is effectively its front door — if the site is down
-                    when a potential client tries to book, that booking is likely lost to a competitor.</li>
-                <li><strong>Affordable pricing for small businesses:</strong> Monthly cost should be reasonable for a
-                    small owner-operated salon. I will compare entry-level shared hosting plans and look for
-                    promotional pricing with transparent renewal rates.</li>
-                <li><strong>Included free SSL/TLS certificate:</strong> Required to enable HTTPS; must be available
-                    at no extra cost, ideally through Let's Encrypt.</li>
-                <li><strong>Sufficient storage and bandwidth:</strong> The site will include a photo-heavy gallery,
-                    so the host must provide adequate storage (at minimum 10 GB) and unmetered or generous bandwidth
-                    to handle image-heavy page loads without throttling.</li>
-                <li><strong>PHP support:</strong> Required for server-side processing of the contact form.</li>
-                <li><strong>cPanel or an easy-to-use control panel:</strong> Simplifies file uploads, domain
-                    management, and email setup for a non-technical small business owner.</li>
-                <li><strong>Good reputation and independent reviews:</strong> I will cross-check candidate hosts
-                    against third-party review sources before making a final recommendation to the client.</li>
-            </ol>
+    <!-- 7. Security -->
+    <section>
+        <span class="section-label">Section 7  -  Security</span>
+        <h2>Security</h2>
+        <p>The initial version of the website will <strong>not include a direct e-commerce
+                component</strong>. If gift card sales are added in the future, they will be handled through a
+            trusted third-party payment processor (such as Square or Stripe) so that no sensitive payment card
+            data ever reaches Sulochana's own server. All content on the website will be <strong>publicly
+                accessible without a password</strong>  -  there is no need to restrict any content behind a login,
+            as the goal is maximum visibility for the salon. Users will not need to create accounts; appointment
+            booking will be handled by an embedded third-party widget (such as Vagaro or Booksy), which manages
+            its own account security.</p>
+        <p>As the designer and developer, I will take the following specific security steps:</p>
+        <ul>
+            <li><strong>Implement HTTPS</strong> by enabling a free SSL/TLS certificate (via Let's Encrypt
+                through the hosting provider) to encrypt all data in transit, including any form submissions.</li>
+            <li><strong>Sanitize all form inputs server-side</strong> to prevent cross-site scripting (XSS)
+                attacks and injection vulnerabilities. Client-side validation will serve as a usability aid only,
+                not as the primary security control.</li>
+            <li><strong>Add a CAPTCHA</strong> (hCaptcha or Google reCAPTCHA) to the contact form to prevent
+                spam bot submissions.</li>
+            <li><strong>Avoid displaying the salon's email address as plain text</strong> in the HTML source; use
+                a contact form or obfuscated link to deter email harvesting.</li>
+            <li><strong>Set correct file permissions</strong> on the server so configuration files and
+                directories outside the web root are not publicly accessible.</li>
+            <li><strong>Keep any server-side scripts or plugins updated</strong> to the latest
+                security-patched versions to close known vulnerabilities.</li>
+        </ul>
+    </section>
 
-            <h3>Special Technologies Needed</h3>
-            <ul>
-                <li><strong>SSL/TLS certificate:</strong> Required for HTTPS, contact form security, and Google
-                    search ranking.</li>
-                <li><strong>Third-party booking widget (Vagaro, Booksy, or similar):</strong> Embedded via an iframe
-                    or JavaScript snippet to provide online appointment scheduling without building a custom booking
-                    system from scratch.</li>
-                <li><strong>PHP or serverless form handler:</strong> For processing the contact form and sending
-                    email notifications to Rabina.</li>
-                <li><strong>No shopping cart is required</strong> for the initial launch, as the salon does not sell
-                    products online at this stage.</li>
-            </ul>
+    <!-- 8. Web Hosting -->
+    <section>
+        <span class="section-label">Section 8  -  Web Hosting</span>
+        <h2>Web Hosting</h2>
 
-            <h3>Programming and Scripting Languages</h3>
-            <ul>
-                <li><strong>HTML5:</strong> All page structure and semantic markup.</li>
-                <li><strong>CSS3:</strong> Responsive layout, service card grid, gallery grid, typography, and visual
-                    design.</li>
-                <li><strong>JavaScript:</strong> Mobile hamburger menu, testimonial slider, smooth scroll, and
-                    client-side form validation.</li>
-                <li><strong>PHP:</strong> Server-side processing of the contact form submission.</li>
-            </ul>
+        <h3>Criteria for Selecting a Web Host</h3>
+        <p>Rather than selecting a host arbitrarily, I will evaluate candidates against a defined set of criteria
+            tailored to the needs of a small business website:</p>
+        <ol>
+            <li><strong>Uptime guarantee:</strong> A documented 99.9% or higher uptime guarantee in the host's
+                Service Level Agreement. A salon's website is effectively its front door  -  if the site is down
+                when a potential client tries to book, that booking is likely lost to a competitor.</li>
+            <li><strong>Affordable pricing for small businesses:</strong> Monthly cost should be reasonable for a
+                small owner-operated salon. I will compare entry-level shared hosting plans and look for
+                promotional pricing with transparent renewal rates.</li>
+            <li><strong>Included free SSL/TLS certificate:</strong> Required to enable HTTPS; must be available
+                at no extra cost, ideally through Let's Encrypt.</li>
+            <li><strong>Sufficient storage and bandwidth:</strong> The site will include a photo-heavy gallery,
+                so the host must provide adequate storage (at minimum 10 GB) and unmetered or generous bandwidth
+                to handle image-heavy page loads without throttling.</li>
+            <li><strong>PHP support:</strong> Required for server-side processing of the contact form.</li>
+            <li><strong>cPanel or an easy-to-use control panel:</strong> Simplifies file uploads, domain
+                management, and email setup for a non-technical small business owner.</li>
+            <li><strong>Good reputation and independent reviews:</strong> I will cross-check candidate hosts
+                against third-party review sources before making a final recommendation to the client.</li>
+        </ol>
 
-            <h3>Domain Name</h3>
-            <p>After checking availability on Network Solutions (netsol.com), the domain name
-                <strong>rabinabeautyparlor.com</strong> is available. I selected the <code>.com</code> top-level
-                domain because it is the most widely recognized and trusted extension for commercial businesses, and
-                most users default to typing <code>.com</code> when entering a business name. The domain uses the
-                full business name — "Rabina Beauty Parlor" — making it easy to remember, easy to spell from a
-                business card, and immediately recognizable as belonging to this specific salon. The name is also
-                direct and easy to include on printed materials such as appointment cards and flyers.
-            </p>
-        </section>
+        <h3>Special Technologies Needed</h3>
+        <ul>
+            <li><strong>SSL/TLS certificate:</strong> Required for HTTPS, contact form security, and Google
+                search ranking.</li>
+            <li><strong>Third-party booking widget (Vagaro, Booksy, or similar):</strong> Embedded via an iframe
+                or JavaScript snippet to provide online appointment scheduling without building a custom booking
+                system from scratch.</li>
+            <li><strong>PHP or serverless form handler:</strong> For processing the contact form and sending
+                email notifications to Rabina.</li>
+            <li><strong>No shopping cart is required</strong> for the initial launch, as the salon does not sell
+                products online at this stage.</li>
+        </ul>
 
-        <!-- 9. Marketing -->
-        <section>
-            <span class="section-label">Section 9 — Marketing</span>
-            <h2>Marketing</h2>
-            <p>The website will be marketed through multiple channels suited to a local beauty business. Rabina's
-                existing Instagram and Facebook accounts will be updated to prominently feature the website URL in
-                the profile bio and will drive followers directly to specific pages — for instance, to the Services
-                page when announcing a new treatment, or to the Book Appointment page during promotional campaigns.
-                The salon will be listed and verified on <strong>Google Business Profile</strong>, which is essential
-                for local service business discovery in Kathmandu. The website URL will appear on all printed
-                materials: appointment reminder cards, business cards, loyalty punch cards, and any window signage.
-                A QR code linking to the Book Appointment page can be placed at the front desk for clients to
-                scan.</p>
-            <p>The following <strong>SEO elements</strong> will be implemented during development:</p>
-            <ul>
-                <li>A unique, descriptive <code>&lt;title&gt;</code> tag for every page (e.g., <em>"Hair &amp; Beauty
-                        Services — Rabina Beauty Parlor | Kathmandu, Nepal"</em>)</li>
-                <li>A unique <code>&lt;meta name="description"&gt;</code> tag for every page, 150–160 characters,
-                    summarizing page content and including city and service keywords</li>
-                <li>Semantic HTML5 elements (<code>header</code>, <code>nav</code>, <code>main</code>,
-                    <code>section</code>, <code>footer</code>) for clear page structure that search engines can
-                    parse
-                </li>
-                <li>Descriptive <code>alt</code> attributes on all gallery and service images</li>
-                <li>Consistent use of local keywords: "Kathmandu," "beauty parlor Kathmandu," "hair salon
-                    Kathmandu," "bridal makeup Kathmandu"</li>
-                <li>A <code>sitemap.xml</code> file submitted to Google Search Console to help the search engine
-                    discover all pages</li>
-                <li>Fast page load times through compressed images — important for both Google ranking and for mobile
-                    visitors on cellular connections</li>
-                <li>Mobile-first responsive design — a confirmed Google ranking factor and essential for this
-                    audience</li>
-            </ul>
-        </section>
+        <h3>Programming and Scripting Languages</h3>
+        <ul>
+            <li><strong>HTML5:</strong> All page structure and semantic markup.</li>
+            <li><strong>CSS3:</strong> Responsive layout, service card grid, gallery grid, typography, and visual
+                design.</li>
+            <li><strong>JavaScript:</strong> Mobile hamburger menu, testimonial slider, smooth scroll, and
+                client-side form validation.</li>
+            <li><strong>PHP:</strong> Server-side processing of the contact form submission.</li>
+        </ul>
 
-        <!-- 10. Project Reflection -->
-        <section>
-            <span class="section-label">Section 10 — Project Reflection</span>
-            <h2>Project Reflection</h2>
+        <h3>Domain Name</h3>
+        <p>After checking availability on Network Solutions (netsol.com), the domain name
+            <strong>rabinabeautyparlor.com</strong> is available. I selected the <code>.com</code> top-level
+            domain because it is the most widely recognized and trusted extension for commercial businesses, and
+            most users default to typing <code>.com</code> when entering a business name. The domain uses the
+            full business name  -  "Rabina Beauty Parlor"  -  making it easy to remember, easy to spell from a
+            business card, and immediately recognizable as belonging to this specific salon. The name is also
+            direct and easy to include on printed materials such as appointment cards and flyers.
+        </p>
+    </section>
 
-            <h3>What I Learned Building the Flowchart</h3>
-            <p>Building the site map flowchart was the most instructive step in this proposal. My first draft of the
-                navigation produced a four-level hierarchy — home branching to sections, sections to sub-pages, and
-                sub-pages to further detail pages. When I drew the full structure as a visual diagram, it became
-                immediately obvious that the hierarchy was too deep. A visitor looking for a simple piece of
-                information would have to click through three levels to find it, which is well
-                beyond the recommended two-to-three click rule for key content. The diagram made that structural flaw
-                visible in a way that a written outline did not. I restructured the navigation so that the most
-                important pages Services, Gallery, and Book Appointment are always just one click away from the
-                home page, with only the Services page having a dropdown sub-menu for the service categories.</p>
-            <p>I used draw.io (diagrams.net) to build the site map diagram. The tool is free, browser-based, and
-                requires no account to use. I found it much easier to use than Gliffy, which required registration,
-                and the drag-and-drop connector feature made it fast to revise the structure after I reorganized the
-                hierarchy. The export-to-PNG feature made embedding the finished diagram straightforward.</p>
+    <!-- 9. Marketing -->
+    <section>
+        <span class="section-label">Section 9  -  Marketing</span>
+        <h2>Marketing</h2>
+        <p>The website will be marketed through multiple channels suited to a local beauty business. Rabina's
+            existing Instagram and Facebook accounts will be updated to prominently feature the website URL in
+            the profile bio and will drive followers directly to specific pages  -  for instance, to the Services
+            page when announcing a new treatment, or to the Book Appointment page during promotional campaigns.
+            The salon will be listed and verified on <strong>Google Business Profile</strong>, which is essential
+            for local service business discovery in Kathmandu. The website URL will appear on all printed
+            materials: appointment reminder cards, business cards, loyalty punch cards, and any window signage.
+            A QR code linking to the Book Appointment page can be placed at the front desk for clients to
+            scan.</p>
+        <p>The following <strong>SEO elements</strong> will be implemented during development:</p>
+        <ul>
+            <li>A unique, descriptive <code>&lt;title&gt;</code> tag for every page (e.g., <em>"Hair &amp; Beauty
+                    Services  -  Rabina Beauty Parlor | Kathmandu, Nepal"</em>)</li>
+            <li>A unique <code>&lt;meta name="description"&gt;</code> tag for every page, 150–160 characters,
+                summarizing page content and including city and service keywords</li>
+            <li>Semantic HTML5 elements (<code>header</code>, <code>nav</code>, <code>main</code>,
+                <code>section</code>, <code>footer</code>) for clear page structure that search engines can
+                parse
+            </li>
+            <li>Descriptive <code>alt</code> attributes on all gallery and service images</li>
+            <li>Consistent use of local keywords: "Kathmandu," "beauty parlor Kathmandu," "hair salon
+                Kathmandu," "bridal makeup Kathmandu"</li>
+            <li>A <code>sitemap.xml</code> file submitted to Google Search Console to help the search engine
+                discover all pages</li>
+            <li>Fast page load times through compressed images  -  important for both Google ranking and for mobile
+                visitors on cellular connections</li>
+            <li>Mobile-first responsive design  -  a confirmed Google ranking factor and essential for this
+                audience</li>
+        </ul>
+    </section>
 
-            <h3>Challenges in Developing the Main Navigation</h3>
-            <p>The central challenge in planning the main navigation was balancing comprehensiveness with simplicity.
-                A full-service beauty salon offers many different services across several categories, and my initial
-                instinct was to give each category its own top-level navigation link Hair, Skin, Nails, Bridal,
-                Gallery, Book, About, Contact. That gave me eight top-level items plus sub-items under several of
-                them, which felt cluttered and would collapse into a very long hamburger menu on mobile. Testing the
-                navigation by sketching it on paper made it clear that visitors don't arrive at a beauty salon
-                website looking for a specific category they arrive wanting to do one of three things: see what
-                services are offered, see photos of the work, or book an appointment. Everything else is
-                secondary.</p>
+    <!-- 10. Project Reflection -->
+    <section>
+        <span class="section-label">Section 10  -  Project Reflection</span>
+        <h2>Project Reflection</h2>
 
-            <p>I resolved the issue by consolidating all service categories (Hair, Skin &amp; Face, Bridal) under a
-                single "Services" top-level link with a dropdown, reducing the top-level navigation to seven items.
-                The three most important actions Services, Gallery, and Book Appointment are positioned first in
-                the navigation order so they receive the most visual attention. This structure is manageable on
-                desktop and collapses cleanly on mobile.</p>
+        <h3>What I Learned Building the Flowchart</h3>
+        <p>Building the site map flowchart was the most instructive step in this proposal. My first draft of the
+            navigation produced a four-level hierarchy  -  home branching to sections, sections to sub-pages, and
+            sub-pages to further detail pages. When I drew the full structure as a visual diagram, it became
+            immediately obvious that the hierarchy was too deep. A visitor looking for a simple piece of
+            information would have to click through three levels to find it, which is well
+            beyond the recommended two-to-three click rule for key content. The diagram made that structural flaw
+            visible in a way that a written outline did not. I restructured the navigation so that the most
+            important pages Services, Gallery, and Book Appointment are always just one click away from the
+            home page, with only the Services page having a dropdown sub-menu for the service categories.</p>
+        <p>I used draw.io (diagrams.net) to build the site map diagram. The tool is free, browser-based, and
+            requires no account to use. I found it much easier to use than Gliffy, which required registration,
+            and the drag-and-drop connector feature made it fast to revise the structure after I reorganized the
+            hierarchy. The export-to-PNG feature made embedding the finished diagram straightforward.</p>
 
-            <p>A developer new to building websites who attempted a project like this would likely face a different
-                challenge: getting the gallery grid to display correctly and responsively. A photo gallery requires
-                CSS grid or flexbox, careful attention to image aspect ratios, and image compression to prevent slow
-                load times. The temptation is to add too many high-resolution photos too quickly, which results in a
-                beautiful-looking page that loads slowly on a mobile device and frustrates the visitor. The best
-                resolution is to compress all images before uploading, establish a consistent aspect ratio for all
-                gallery thumbnails early in development, and test the gallery on an actual smartphone as frequently
-                as on a desktop browser.</p>
-        </section>
+        <h3>Challenges in Developing the Main Navigation</h3>
+        <p>The central challenge in planning the main navigation was balancing comprehensiveness with simplicity.
+            A full-service beauty salon offers many different services across several categories, and my initial
+            instinct was to give each category its own top-level navigation link Hair, Skin, Nails, Bridal,
+            Gallery, Book, About, Contact. That gave me eight top-level items plus sub-items under several of
+            them, which felt cluttered and would collapse into a very long hamburger menu on mobile. Testing the
+            navigation by sketching it on paper made it clear that visitors don't arrive at a beauty salon
+            website looking for a specific category they arrive wanting to do one of three things: see what
+            services are offered, see photos of the work, or book an appointment. Everything else is
+            secondary.</p>
 
-    </main>
+        <p>I resolved the issue by consolidating all service categories (Hair, Skin &amp; Face, Bridal) under a
+            single "Services" top-level link with a dropdown, reducing the top-level navigation to seven items.
+            The three most important actions Services, Gallery, and Book Appointment are positioned first in
+            the navigation order so they receive the most visual attention. This structure is manageable on
+            desktop and collapses cleanly on mobile.</p>
 
-    <footer>
-        <a href="../index.html" class="home-btn">&#8962; Home</a>
-        <p>&copy; 2026 Garima Shrestha | CMST 386</p>
-    </footer>
+        <p>A developer new to building websites who attempted a project like this would likely face a different
+            challenge: getting the gallery grid to display correctly and responsively. A photo gallery requires
+            CSS grid or flexbox, careful attention to image aspect ratios, and image compression to prevent slow
+            load times. The temptation is to add too many high-resolution photos too quickly, which results in a
+            beautiful-looking page that loads slowly on a mobile device and frustrates the visitor. The best
+            resolution is to compress all images before uploading, establish a consistent aspect ratio for all
+            gallery thumbnails early in development, and test the gallery on an actual smartphone as frequently
+            as on a desktop browser.</p>
+    </section>
+
+</main>
+
+<footer>
+    <a href="../index.html" class="home-btn">&#8962; Home</a>
+    <p>&copy; 2026 Garima Designs | CMST 386 &mdash; <a href="../privacy-policy.html">Privacy Policy</a> &middot; <a href="../terms.html">Terms of Service</a></p>
+</footer>
 </body>
 
 </html>

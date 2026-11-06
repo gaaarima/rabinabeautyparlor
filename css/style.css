@@ -404,6 +404,16 @@ footer p {
     color:   rgba(255,255,255,.6);
 }
 
+footer a {
+    color:           rgba(255,255,255,.85);
+    text-decoration: underline;
+    text-underline-offset: 2px;
+}
+
+footer a:hover {
+    color: #ffffff;
+}
+
 footer a.home-btn {
     margin-bottom: .75rem;
 }
